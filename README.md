@@ -6,8 +6,8 @@ Hi, I'm DBcide — Developer from Annecy, France.
 [![Linkedin: olivierfrancais](https://img.shields.io/badge/-Linkedin-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/olivier-français-05a2b4272/)](https://www.linkedin.com/in/olivier-français-05a2b4272/)
 
 <div align="center">
-  <img height="180em" src="https://vercel.app" alt="DBcide github stats" /> 
-  <img height="180em" src="https://vercel.app" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DBcide&show_icons=true&count_private=true&hide_border=true&title_color=6495ED&icon_color=6495ED&text_color=6495ED&bg_color=0d1117" alt="Caio Schwab github stats" /> 
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DBcide&layout=compact&hide_border=true&title_color=6495ED&text_color=6495ED&bg_color=0d1117" />
 </div>
 
 ## 🚀 Projects
