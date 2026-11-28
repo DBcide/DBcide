@@ -7,7 +7,7 @@ Hi, I'm DBcide — Developer from Annecy, France.
 
 <div align="center">
   <img height="180em" src="https://vercel.app" alt="DBcide github stats" /> 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DBcide&layout=compact&hide_border=true&title_color=6495ED&text_color=6495ED&bg_color=0d1117" />
+  <img height="180em" src="https://vercel.app" />
 </div>
 
 ## 🚀 Projects
